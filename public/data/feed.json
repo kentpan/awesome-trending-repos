@@ -1,5 +1,12 @@
 [
   {
+    "id": "1797081946678",
+    "date": "2026-12-12T13:25:43.987Z",
+    "title": "Daily Update: 25 repos curated",
+    "summary": "Top languages today: TypeScript, JavaScript, Rust, Python, Go. Rising star: Hentai-Park.",
+    "type": "update"
+  },
+  {
     "id": "1796995245791",
     "date": "2026-12-11T13:20:43.210Z",
     "title": "Daily Update: 25 repos curated",
@@ -128,13 +135,6 @@
   {
     "id": "1795411387049",
     "date": "2026-11-23T05:23:04.631Z",
-    "title": "Daily Update: 25 repos curated",
-    "summary": "Top languages today: Python, TypeScript, Shell, C++, JavaScript. Rising star: Claude-BugHunter.",
-    "type": "update"
-  },
-  {
-    "id": "1795322684082",
-    "date": "2026-11-22T04:44:41.820Z",
     "title": "Daily Update: 25 repos curated",
     "summary": "Top languages today: Python, TypeScript, Shell, C++, JavaScript. Rising star: Claude-BugHunter.",
     "type": "update"
